@@ -35,20 +35,20 @@ pinned by SHA-256 and each script publishes its own checksum ([install.sh.sha256
 
 | Project | What it does | Platforms | Install |
 | --- | --- | --- | --- |
-| [Lotus Share](https://github.com/tsudev-org/lotus-share) | Share files and messages on the same Wi-Fi, end-to-end encrypted (fork of LocalSend) | Windows · macOS · Linux · Android | Scoop · Homebrew · APT/DNF |
-| [tsudev-files](https://github.com/tsudev-org/tsudev-files) | Offline file converter for 260+ formats (fork of Filee) | Windows · macOS · Linux | Scoop · Homebrew · APT/DNF |
-| [tsudev-trafficmonitor](https://github.com/tsudev-org/tsudev-trafficmonitor) | Network/CPU/RAM monitor on the Windows taskbar (fork of TrafficMonitor) | Windows | Scoop |
-| [cwico](https://github.com/tsudev-org/tsudev-cwico) | Deep Windows cleanup with a restore point before every run | Windows | winget |
-| [tsudev SWICO](https://github.com/tsudev-org/tsudev-swico) | Windows/Office licensing check and hardware inventory, offline | Windows | winget · Scoop |
-| [tsudev-contact](https://github.com/tsudev-org/tsudev-contact) | CSV contacts to vCard (.vcf) with preview | Windows | Scoop |
+| [Lotus Share](https://github.com/tsumind-org/lotus-share) | Share files and messages on the same Wi-Fi, end-to-end encrypted (fork of LocalSend) | Windows · macOS · Linux · Android | Scoop · Homebrew · APT/DNF |
+| [tsudev-files](https://github.com/tsumind-org/tsufiles) | Offline file converter for 260+ formats (fork of Filee) | Windows · macOS · Linux | Scoop · Homebrew · APT/DNF |
+| [tsudev-trafficmonitor](https://github.com/tsumind-org/tsutramon) | Network/CPU/RAM monitor on the Windows taskbar (fork of TrafficMonitor) | Windows | Scoop |
+| [cwico](https://github.com/tsumind-org/tsucwico) | Deep Windows cleanup with a restore point before every run | Windows | winget |
+| [tsudev SWICO](https://github.com/tsumind-org/tsuswico) | Windows/Office licensing check and hardware inventory, offline | Windows | winget · Scoop |
+| [tsudev-contact](https://github.com/tsumind-org/tsucontact) | CSV contacts to vCard (.vcf) with preview | Windows | Scoop |
 
-Package infrastructure: [scoop-bucket](https://github.com/tsudev-org/scoop-bucket) ·
-[homebrew-tap](https://github.com/tsudev-org/homebrew-tap) ·
-[linux-packages](https://github.com/tsudev-org/linux-packages) (signed APT/RPM at `pkg.tsudev.com`).
-Engineering rules shared by every repo: [tsudev-standards](https://github.com/tsudev-org/tsudev-standards).
+Package infrastructure: [scoop-bucket](https://github.com/tsumind-org/scoop-bucket) ·
+[homebrew-tap](https://github.com/tsumind-org/homebrew-tap) ·
+[linux-packages](https://github.com/tsumind-org/linux-packages) (signed APT/RPM at `pkg.tsudev.com`).
+Engineering rules shared by every repo: [tsudev-standards](https://github.com/tsumind-org/tsumind-standards).
 
 ## Contributing
 
 Issues, translations and pull requests are welcome in every repository - see
-[CONTRIBUTING](https://github.com/tsudev-org/.github/blob/main/CONTRIBUTING.md). Security reports go through
+[CONTRIBUTING](https://github.com/tsumind-org/.github/blob/main/CONTRIBUTING.md). Security reports go through
 **private vulnerability reporting** on each repository's Security tab, never public issues.
