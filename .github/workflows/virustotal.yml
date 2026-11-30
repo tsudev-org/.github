@@ -10,7 +10,7 @@ name: VirusTotal (dùng chung)
 #     needs: release
 #     permissions:
 #       contents: write          # đọc Release nháp, sửa notes, đưa về nháp khi bị gắn cờ
-#     uses: tsudev-org/.github/.github/workflows/virustotal.yml@<SHA ghim>   # ghim SHA như mọi action
+#     uses: tsumind-org/.github/.github/workflows/virustotal.yml@<SHA ghim>   # ghim SHA như mọi action
 #     with:
 #       tag: ${{ needs.release.outputs.tag }}
 #     secrets:
