@@ -1,6 +1,6 @@
 # Security policy
 
-Applies to every `tsumind-org` repository that does not ship its own `SECURITY.md`.
+Applies to every `tsumind-org` (TsuMIND) repository that does not ship its own `SECURITY.md`.
 
 ## Reporting a vulnerability
 
@@ -16,4 +16,4 @@ _Tiếng Việt: đừng báo lỗ hổng qua Issue công khai - dùng **Securit
 ## Supported versions
 
 Only the latest release of each project receives security fixes. Install and update through a package manager
-(winget, Scoop, Homebrew, APT/DNF - see <https://tsudev.com/apps#cai-bang-lenh>) to stay current.
+(winget, Scoop, Homebrew, APT/DNF - see <https://tsumind.com/apps#cai-bang-lenh>) to stay current.

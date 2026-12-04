@@ -1,0 +1,31 @@
+name: CI
+
+# Cổng PR của repo hồ sơ tổ chức: bộ quy ước đồng bộ đúng, cổng quy ước, cổng tên TsuMIND (phiếu HD-0007.dotgithub,
+# NAMING_CONVENTION.md mục 21 điểm 6). Không có mã chạy được nên không có bước build/test.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  # Chạy tay khi sự kiện PR bị GitHub nuốt mất (GIT_WORKFLOW 4.6).
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  standards:
+    name: Quy ước
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - run: ./scripts/check-standards.sh
+      - run: ./scripts/sync-standards.sh --check
+      - name: Cổng tên TsuMIND
+        run: NAMING_LEGACY=full NAMING_STRICT=1 .standards/scripts/check-naming.sh

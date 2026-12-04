@@ -1,4 +1,4 @@
-# Contributing to tsudev
+# Contributing to TsuMIND
 
 Thank you for helping! These defaults apply to every `tsumind-org` repository that does not ship its own
 `CONTRIBUTING.md` (several do - check the repository root first).
