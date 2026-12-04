@@ -28,14 +28,14 @@ trong CI; PR gộp vào `main`.
 không có mã), chạy thử `bp-wsl.cjs new` + `fill` (chưa `--submit`), id ghi vào bảng dưới. Nộp khi chủ dự án ủy quyền đúng repo này.
 **Mô hình**: Sonnet
 
-- [ ] Soạn hồ sơ theo mẫu `.standards/docs/certification/`
-- [ ] Chạy thử điền (👤 đăng nhập bestpractices.dev), ghi id
+- [x] Soạn hồ sơ theo mẫu `.standards/docs/certification/` (47 Met, 16 N/A, 4 Unmet chỉ ở tiêu chí SUGGESTED)
+- [x] Tạo hồ sơ 17469, chạy thử điền 100%, nộp 04/12/2026 ⇒ **passing**; huy hiệu gắn vào README
 
 ## Kế hoạch huy hiệu
 
 | Mã | Huy hiệu | Trạng thái | Hồ sơ | Hạn | Người làm |
 | --- | --- | --- | --- | --- | --- |
-| C1 | OpenSSF Best Practices | chưa (Phase HH) | `docs/certification/openssf-best-practices.md` | 31/12/2026 | agent (👤 đăng nhập) |
+| C1 | OpenSSF Best Practices | **passing** ([17469](https://www.bestpractices.dev/projects/17469), 04/12/2026) ⇒ silver | `docs/certification/openssf-best-practices.md` | silver: 31/03/2027 | agent |
 | C2 | OpenSSF Scorecard | đang chạy (`.github/workflows/scorecard.yml` ghim SHA); đích >= 7 | `docs/THREAT_MODEL.md` mục 2 | liên tục | agent |
 | C3 | Chữ ký + chứng thực bản phát hành | không áp dụng: repo không có Release | - | - | - |
 | C4 | Microsoft Store | không áp dụng: không phải app Windows | - | - | - |
