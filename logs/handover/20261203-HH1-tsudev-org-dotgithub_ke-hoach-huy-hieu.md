@@ -3,7 +3,7 @@
 - **Mã phiếu**: 20261203-HH1-tsudev-org-dotgithub (`HD` + yêu cầu chủ dự án; Phase HH1 ở bộ quy ước)
 - **Từ**: `tsumind-org/tsumind-standards` (phiên `tsudev-standards`) - **Đến**: `tsumind-org/.github` (`~/projects/tsudev-org-dotgithub`)
 - **Thời điểm**: 03/12/2026
-- **Trạng thái**: MỞ (một phần xong 04/12/2026)
+- **Trạng thái**: ĐÓNG - 04/12/2026 (tsudev-org-dotgithub)
 - **Ưu tiên / hạn**: trung bình - lập kế hoạch trong 7 ngày (10/12/2026); hồ sơ theo hạn trong kế hoạch
 - **Chuẩn**: bộ quy ước `13.2.0` - ADR-0012, `docs/CERTIFICATION.md` (PR tsumind-standards #204; trước khi gộp đọc trên nhánh `hh1-chuong-trinh-huy-hieu`)
 
@@ -47,3 +47,4 @@ hiệu/bản quyền (OpenSSF Best Practices, Microsoft, Google, nền tảng kh
 
 - **Đã làm**: đã lập `## Kế hoạch huy hiệu` trong `docs/PLAN.md` (C1 chưa - Phase HH, C2 đang chạy, còn lại không áp dụng có lý do); sync `v13.28.0`. Còn: hồ sơ C1 (Phase HH).
 - **Ngày**: 04/12/2026
+- **Bổ sung**: C1 OpenSSF Best Practices **passing** - hồ sơ [17469](https://www.bestpractices.dev/projects/17469), nộp 04/12/2026 theo ủy quyền của chủ dự án; `docs/certification/openssf-best-practices.{json,md}`; huy hiệu ở README.
