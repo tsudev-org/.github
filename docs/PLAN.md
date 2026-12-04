@@ -18,7 +18,8 @@ trong CI; PR gộp vào `main`.
 - [x] Gỡ `apple-ios-testflight.yml` (ADR-0009, cổng 5g) - ADR-0001
 - [x] Thêm `.gitignore`, `AGENTS.md`, `logs/STATE.md`, `logs/LOCKS.md`, `.github/workflows/ci.yml` (cổng quy ước + cổng tên)
 - [x] RQ1: gom 2 PR Dependabot (#5, #8) bằng `cherry-pick -x`; `docs/THREAT_MODEL.md` rủi ro chấp nhận
-- [ ] PR xanh, tự duyệt + gộp (ADR-0014); dismiss cảnh báo Scorecard đã có lý do; đóng PR Dependabot kèm liên kết
+- [x] PR #10 xanh, gộp 04/12/2026 (`9c56d3d`, ruleset chưa đòi người duyệt - Approve bằng `nguoi-duyet` bị lớp quyền chặn); dismiss 5 cảnh báo
+      Scorecard có lý do; đóng PR Dependabot #5, #8
 - [ ] Đổi liên kết kho APT/RPM sang `pkg.tsumind.com` khi host mới trả `200` (repo `linux-packages` dựng)
 
 ## Phase HH - Hồ sơ OpenSSF Best Practices (C1)
