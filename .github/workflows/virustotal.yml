@@ -1,8 +1,8 @@
 name: VirusTotal (dùng chung)
 
-# Workflow DÙNG CHUNG (workflow_call) cho mọi repo app tsudev: gửi tệp của một Release lên VirusTotal, chờ kết quả,
+# Workflow DÙNG CHUNG (workflow_call) cho mọi repo app TsuMIND: gửi tệp của một Release lên VirusTotal, chờ kết quả,
 # ghi bảng link báo cáo vào Release notes; có engine gắn cờ ⇒ đưa Release về NHÁP và báo đỏ.
-# Chuẩn: tsudev-standards v3.7.0 `docs/DISTRIBUTION_TRUST.md` mục 3 + mục 7; phiếu toàn hệ 20261117-P2 (P1 bước 3).
+# Chuẩn: tsumind-standards (từ v3.7.0) `docs/DISTRIBUTION_TRUST.md` mục 3 + mục 7; phiếu toàn hệ 20261117-P2 (P1 bước 3).
 #
 # Cách gọi (trong workflow phát hành của repo app, SAU job tạo Release, TRƯỚC khi công bố/đẩy kênh):
 #
@@ -10,7 +10,7 @@ name: VirusTotal (dùng chung)
 #     needs: release
 #     permissions:
 #       contents: write          # đọc Release nháp, sửa notes, đưa về nháp khi bị gắn cờ
-#     uses: tsudev-org/.github/.github/workflows/virustotal.yml@<SHA ghim>   # ghim SHA như mọi action
+#     uses: tsumind-org/.github/.github/workflows/virustotal.yml@<SHA ghim>   # ghim SHA như mọi action
 #     with:
 #       tag: ${{ needs.release.outputs.tag }}
 #     secrets:

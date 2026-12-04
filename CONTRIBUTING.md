@@ -1,6 +1,6 @@
-# Contributing to tsudev
+# Contributing to TsuMIND
 
-Thank you for helping! These defaults apply to every `tsudev-org` repository that does not ship its own
+Thank you for helping! These defaults apply to every `tsumind-org` repository that does not ship its own
 `CONTRIBUTING.md` (several do - check the repository root first).
 
 _Tiếng Việt: mọi đóng góp đều được chào đón - báo lỗi, đề xuất tính năng, dịch, sửa tài liệu hay gửi pull request. Bạn có thể viết issue bằng tiếng Việt hoặc tiếng Anh._
